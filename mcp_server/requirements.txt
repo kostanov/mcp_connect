@@ -1,0 +1,6 @@
+mcp>=1.27.0
+uvicorn>=0.48.0
+httpx>=0.28.0
+python-dotenv>=1.2.0
+qrcode>=8.0
+pillow>=12.0

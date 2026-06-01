@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+mcp_server/products.db
+mcp_server/qr_cache/
+.ruff_cache/
