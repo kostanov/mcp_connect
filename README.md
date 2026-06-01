@@ -9,6 +9,28 @@ mcp_server/     — MCP product-mcp (SQLite, SSE/HTTP)
 telegram_bot/   — Telegram-бот (aiogram + OpenAI + MCP client)
 ```
 
+## Снимки работы
+
+### Старт и список товаров
+![Старт и список товаров](screenshots/chat-1.png)
+![Продолжение списка товаров](screenshots/chat-2.png)
+
+### Список категорий
+![Список категорий](screenshots/chat-3.png)
+
+### Поиск по категориям
+![Категория мясо](screenshots/chat-4.png)
+![Категория снеки](screenshots/chat-5.png)
+
+### Добавление товара
+![Добавление товара](screenshots/chat-6.png)
+
+### Генерация QR-кода
+![QR-код товара](screenshots/chat-7.png)
+
+### Калькулятор
+![Пример вычисления](screenshots/chat-8.png)
+
 ## Требования
 
 - Python 3.12+
@@ -34,10 +56,10 @@ cp .env.example .env
 
 ```bash
 # Из корня проекта
-uv run python mcp_server/server.py
+uv run mcp_server/server.py
 
 # Или из каталога mcp_server
-cd mcp_server && uv run python server.py
+cd mcp_server && uv run server.py
 ```
 
 Сервер поднимается на `http://127.0.0.1:8000`, SSE endpoint: `/sse`.
@@ -48,7 +70,7 @@ cd mcp_server && uv run python server.py
 В отдельном терминале:
 
 ```bash
-uv run python telegram_bot/bot.py
+uv run telegram_bot/bot.py
 ```
 
 ## Переменные окружения
@@ -88,8 +110,8 @@ uv run python telegram_bot/bot.py
 
 ```bash
 just          # список команд
-just run-server
-just run-bot
+just mcp
+just bot
 just lint
 just fix
 just format
